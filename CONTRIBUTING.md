@@ -13,7 +13,7 @@ If any of these steps are unclear, please peruse the helpful [GitHub Guide on Fo
 
 ## Using `poetry`
 
-This package uses [`poetry`](https://python-poetry.org/docs/master/#installation) for dependency management and publishing. It is required in order to do local development with `PyCap`.
+This package uses [`poetry`](https://python-poetry.org/docs/#installation) for dependency management and publishing. It is required in order to do local development with `PyCap`.
 
 1. Install `poetry`
 
@@ -34,4 +34,4 @@ $ poetry run pytest
 ```
 
 If you make changes to the dependencies you'll need to handle
-them with the [`poetry add/remove`](https://python-poetry.org/docs/master/basic-usage/#installing-dependencies) commands.
+them with the [`poetry add/remove`](https://python-poetry.org/docs/basic-usage/#installing-dependencies) commands.
